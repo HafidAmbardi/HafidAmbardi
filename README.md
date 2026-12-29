@@ -1,22 +1,29 @@
 # Hafid Ambardi
 
-I build AI agents that take over manual work, and the checks that keep them reliable.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hafidambardi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-11665B?style=flat-square)](https://portfoliohafidambardi.vercel.app)
 
-I'm the AI & Automation Lead at [Xendit](https://www.xendit.co) and the founder of [Habitutor](https://habitutor.id), an exam-prep platform with 20,000+ users.
+I lead AI & Automation at [Xendit](https://www.xendit.co), where I work on document checks for identity verification and AI agents that handle support tickets.
 
-[Portfolio](https://portfoliohafidambardi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hafidambardi)
+I also founded [Habitutor](https://habitutor.id), an exam-prep platform used by **20,000+ users**. We cut AI costs by **30%** by fine-tuning RoBERTa and CoEdIT for our own tasks.
 
-## Working on
+## Selected projects
 
-- **[software-factory](https://github.com/HafidAmbardi/software-factory)**: a Claude Code plugin that turns a request into a checked, reviewed pull request, with more steps for riskier changes.
-- **[Habitutor](https://habitutor.id)**: personalised learning for Indonesian students, built with React, TanStack Start, Hono and PostgreSQL. Fine-tuning our own RoBERTa and CoEdIT models cut its AI costs by 30%.
-- **[AIguidebook](https://github.com/HafidAmbardi/AIguidebook)**: a self-directed curriculum for AI and systems engineering, with reusable notebooks for tabular data.
+### [Software Factory](https://github.com/HafidAmbardi/software-factory) &nbsp; [![Verify](https://github.com/HafidAmbardi/software-factory/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/HafidAmbardi/software-factory/actions/workflows/verify.yml)
 
-## Selected work
+How much review does a coding agent need? I built a Claude Code plugin that chooses a workflow based on the risk of a change, then runs checks before opening a pull request. Its [UI/UX designer](https://github.com/HafidAmbardi/software-factory#just-the-designer) also works on existing apps.
 
-- **Automation at Xendit**: document validation for KYC reviews, and LLM agents that handle support tickets.
-- **Fraud detection**: 1st of 300+ teams at the RISTEK UI Datathon 2024, using graph features and XGBoost.
-- **E-commerce search**: 2nd of 300+ teams at the same datathon's search challenge, using a fine-tuned CLIP model and Qdrant.
-- **Smart wheelchair**: a prototype made with Sardjito Hospital that follows a caretaker through hospital corridors, using a depth camera and person tracking.
+### [Fraud detection with loan networks](https://github.com/HafidAmbardi/fraud-detection)
 
-I mostly work in Python and TypeScript. I'm also finishing a computer science degree at Universitas Gadjah Mada.
+Our team placed **first in the RISTEK UI Datathon 2024 qualifier**. Every borrower belonged to one connected network, so we built features from smaller neighborhoods and trained XGBoost. [Explore the idea with four fictional loans](https://github.com/HafidAmbardi/fraud-detection/blob/main/reference_network.ipynb).
+
+### [AI & systems guidebook](https://github.com/HafidAmbardi/AIguidebook)
+
+I keep reusable Python examples for exploring tabular data and building features alongside my study plans for system design and Rust.
+
+## Other work
+
+- **E-commerce search** · Our team placed second in the Datathon search challenge with a fine-tuned CLIP model and Qdrant.
+- **Assistive robotics** · I worked with Sardjito Hospital on a wheelchair prototype that uses a depth camera to follow a caretaker through hospital corridors.
+
+I work mostly in **Python** and **TypeScript** and study computer science at Universitas Gadjah Mada.
