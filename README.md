@@ -3,9 +3,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/hafidambardi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-11665B?style=flat-square)](https://portfoliohafidambardi.vercel.app)
 
-I lead AI & Automation at [Xendit](https://www.xendit.co), where I work on document checks for identity verification and AI agents that handle support tickets.
+I’m the **AI & Automation Lead** at [Xendit](https://www.xendit.co), where I work on document checks for identity verification and AI agents that handle support tickets.
 
-I also founded [Habitutor](https://habitutor.id), an exam-prep platform used by **20,000+ users**. We cut AI costs by **30%** by fine-tuning RoBERTa and CoEdIT for our own tasks.
+I’m also **Co-founder & CTO** at [Habitutor](https://habitutor.id), an exam-prep platform used by **20,000+ users**. We cut AI costs by **30%** by fine-tuning RoBERTa and CoEdIT for our own tasks.
 
 ## Selected projects
 
@@ -15,7 +15,7 @@ How much review does a coding agent need? I built a Claude Code plugin that choo
 
 ### [Fraud detection with loan networks](https://github.com/HafidAmbardi/fraud-detection)
 
-Our team placed **first in the RISTEK UI Datathon 2024 qualifier**. Every borrower belonged to one connected network, so we built features from smaller neighborhoods and trained XGBoost. [Explore the idea with four fictional loans](https://github.com/HafidAmbardi/fraud-detection/blob/main/reference_network.ipynb).
+Our team placed **first in the RISTEK UI Datathon 2024 qualifier**. Every borrower belonged to one connected network, so we built features from smaller neighborhoods and trained XGBoost. [Read our competition notebook](https://github.com/HafidAmbardi/fraud-detection/blob/main/competition.ipynb) or [try a four-loan example](https://github.com/HafidAmbardi/fraud-detection/blob/main/reference_network.ipynb).
 
 ### [AI & systems guidebook](https://github.com/HafidAmbardi/AIguidebook)
 
